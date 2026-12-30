@@ -271,6 +271,7 @@ test-results
 .sessions
 .eval_sessions
 .worktrees/
+.perf-test/
 
 build/
 
